@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Counter</title>
+</head>
+<body class="bg-cyan-900/70">
+    <div>
+        <div class="bg-sky-800 w-full text-white text-center text-5xl p-3 font-bold tracking-wider">
+        <h1>Counter</h1>
+    </div>
+    <div class="bg-sky-300/60 min-h-screen ">
+        <div class="justify-center mx-auto bg-cyan-600 p-10 w-1/2 text-center text-white ">
+            <div class="p-4 mb-7 text-4xl font-bold tracking-widest ">
+                <h1 id="counter">0</h1>
+            </div>
+            <div>
+                 <button onclick="plus()" class="bg-blue-500 p-3 mx-4 my-4 rounded hover:bg-gray-700 border border-transparent hover:border-white transition-transform duration-300 hover:scale-110 cursor-pointer ">+</button>
+                 <button onclick="minus()" class="bg-blue-500 p-3 mx-4 my-4 rounded hover:bg-gray-700 border border-transparent hover:border-white transition-transform duration-300 hover:scale-110 cursor-pointer ">-</button>
+                 <button onclick="reset()" class="bg-blue-500 p-3 mx-4 my-4 rounded hover:bg-gray-700 border border-transparent hover:border-white transition-transform duration-300 hover:scale-110 cursor-pointer ">Reset</button>
+                 <button onclick="save()" class="bg-blue-500 p-3 mx-4 my-4 rounded hover:bg-gray-700 border border-transparent hover:border-white transition-transform duration-300 hover:scale-110 cursor-pointer ">Save</button>
+                 <button onclick="reload()" class="bg-blue-500 p-3 mx-4 my-4 rounded hover:bg-gray-700 border border-transparent hover:border-white transition-transform duration-300 hover:scale-110 cursor-pointer ">Load</button>
+            
+            </div>
+            <div class="p-4 mb-7 text-lg  tracking-widest flex justify-center ">
+               
+               <p id="save"></p>
+            </div>
+            
+        </div>
+
+    </div>
+    </div>
+    <script src="counter.js"></script>
+</body>
+</html>
